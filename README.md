@@ -75,9 +75,16 @@ database with `schema.sql`.
 
 ## Deploy
 
-Merging to `main` does **not** update the live site. After merging, in cPanel open
-Git Version Control → the repository → Manage → Pull or Deploy, then click
-**Update from Remote** and **Deploy HEAD Commit**. The deploy runs `.cpanel.yml`:
+A cPanel cron job checks `main` every five minutes, pulls it and deploys it, so a
+merge reaches the live site within a few minutes. It does not wait for CI: merge
+only pull requests whose check passed. The job (cPanel → Cron Jobs, `*/5 * * * *`):
+
+```sh
+(R=$HOME/herculesinvestmentllc.com; cd $R && git pull -q --ff-only && H=$(git rev-parse HEAD) && [ "$H" != "$(cat $HOME/.deployed 2>/dev/null)" ] && uapi VersionControlDeployment create repository_root=$R && echo $H > $HOME/.deployed) >> $HOME/deploy.log 2>&1
+```
+
+Output goes to `~/deploy.log`. `~/.deployed` records the commit whose deploy was
+last queued; delete it to deploy again. The deploy runs `.cpanel.yml`:
 
 - `index.html`, `robots.txt`, `sitemap.xml`, `404.html` and the `assets/`
   subfolders (`css`, `js`, `img`) are copied to `public_html`.
