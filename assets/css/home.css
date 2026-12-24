@@ -53,20 +53,6 @@ h2.sec-title{font:600 clamp(1.9rem,3.4vw,2.8rem)/1.15 'Fraunces';margin-top:18px
 
 /* ---- Projects ---- */
 
-/* ---- CEO ---- */
-.ceo-panel{background:linear-gradient(135deg,#0B1F3A,#14355F);border-radius:26px;padding:clamp(36px,6vw,72px);display:grid;grid-template-columns:auto 1fr;gap:clamp(32px,5vw,70px);align-items:center;color:#EAF1FB;position:relative;overflow:hidden;box-shadow:var(--shadow-lg)}
-.ceo-panel::after{content:'';position:absolute;width:340px;height:340px;border:1px solid rgba(201,165,92,.25);border-radius:50%;top:-140px;right:-100px}
-.ceo-portrait{width:188px;height:188px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#1E4B8F,#0B1F3A);display:grid;place-items:center;position:relative}
-.ceo-portrait .display{font-size:3.1rem;color:var(--gold);font-weight:500}
-.cp-ring{position:absolute;inset:-13px;border:1px solid rgba(201,165,92,.5);border-radius:50%;animation:spin 26s linear infinite}
-.cp-ring::after{content:'';position:absolute;top:-4px;left:50%;width:8px;height:8px;background:var(--gold);border-radius:50%}
-.ceo-body blockquote{font:italic 500 clamp(1.3rem,2.3vw,1.85rem)/1.55 'Fraunces';position:relative;z-index:1}
-.ceo-body blockquote::before{content:'“';position:absolute;top:-38px;inset-inline-start:-8px;font-size:6rem;color:var(--gold);opacity:.3;line-height:1}
-.ceo-sign{display:flex;align-items:center;gap:16px;margin-top:30px}
-.sig-rule{width:46px;height:1px;background:var(--gold)}
-.ceo-sign strong{display:block;font-size:15px}
-.ceo-sign span{display:block;font:500 10.5px 'Spline Sans Mono';color:#A9BCD6;letter-spacing:.18em;text-transform:uppercase;margin-top:4px}
-
 /* ---- Testimonials ---- */
 
 /* ---- CTA ---- */

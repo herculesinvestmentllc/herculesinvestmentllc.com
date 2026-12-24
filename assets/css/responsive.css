@@ -10,7 +10,6 @@
   
   .ft-grid{grid-template-columns:1fr 1fr}
   
-  .ceo-panel{grid-template-columns:1fr}
   .mini-grid,.mini-grid.mini-4,.proj-grid{grid-template-columns:1fr 1fr}
   .proj-head{flex-direction:column;align-items:flex-start}
   .inv-grid{grid-template-columns:1fr;gap:32px}
