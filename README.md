@@ -75,8 +75,9 @@ database with `schema.sql`.
 
 ## Deploy
 
-Deployment is driven by `.cpanel.yml`, which cPanel runs on each push to the
-tracked branch:
+Merging to `main` does **not** update the live site. After merging, in cPanel open
+Git Version Control → the repository → Manage → Pull or Deploy, then click
+**Update from Remote** and **Deploy HEAD Commit**. The deploy runs `.cpanel.yml`:
 
 - `index.html`, `robots.txt`, `sitemap.xml`, `404.html` and the `assets/`
   subfolders (`css`, `js`, `img`) are copied to `public_html`.
